@@ -1,0 +1,17 @@
+com\secureapi\app\security\UserDetailsServiceImpl.class
+com\secureapi\app\controller\AuthController.class
+com\secureapi\app\config\SecurityConfig.class
+com\secureapi\app\security\JwtUtils.class
+com\secureapi\app\dto\SignupRequest.class
+com\secureapi\app\model\Role.class
+com\secureapi\app\dto\JwtResponse.class
+com\secureapi\app\security\AuthTokenFilter.class
+com\secureapi\app\repository\UserRepository.class
+com\secureapi\app\repository\RoleRepository.class
+com\secureapi\app\model\User.class
+com\secureapi\app\controller\TestController.class
+com\secureapi\app\dto\LoginRequest.class
+com\secureapi\app\model\ERole.class
+com\secureapi\app\SecureApiApplication.class
+com\secureapi\app\security\UserDetailsImpl.class
+com\secureapi\app\dto\MessageResponse.class

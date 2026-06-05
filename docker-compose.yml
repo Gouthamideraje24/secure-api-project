@@ -1,0 +1,31 @@
+version: '3.8'
+
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: secureapi-mysql
+    environment:
+      MYSQL_ROOT_PASSWORD: root1234
+      MYSQL_DATABASE: secureapi_db
+    ports:
+      - "3307:3306"
+    networks:
+      - secureapi-network
+
+  app:
+    build: .
+    container_name: secureapi-app
+    ports:
+      - "8081:8081"
+    environment:
+      SPRING_DATASOURCE_URL: jdbc:mysql://mysql:3306/secureapi_db?createDatabaseIfNotExist=true&useSSL=false&allowPublicKeyRetrieval=true
+      SPRING_DATASOURCE_USERNAME: root
+      SPRING_DATASOURCE_PASSWORD: root1234
+    depends_on:
+      - mysql
+    networks:
+      - secureapi-network
+
+networks:
+  secureapi-network:
+    driver: bridge
